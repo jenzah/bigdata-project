@@ -161,3 +161,55 @@ Pending.
 ## 11. Benchmark and independent verification
 
 Pending.
+
+## 12. DuckDB/dbt setup and first model
+
+Environment validated: 2026-11-30
+First dbt model executed: 2026-12-03
+
+Versions:
+- Python: 3.13.15
+- dbt-core: 1.12.7
+- dbt-duckdb: 1.11.1
+- DuckDB: 2.0.1
+
+Virtual environment:
+~/.venvs/bigdata-dbt/
+
+Dependencies:
+src/dbt/requirements.txt
+
+Project configuration:
+- src/dbt/dbt_project.yml
+- src/dbt/profiles.yml
+- Threads: 4
+- Staging materialization: view
+- Silver and Gold materialization: table
+
+Reproduction commands (from repository root):
+source ~/.venvs/bigdata-dbt/bin/activate
+cd src/dbt
+dbt run --profiles-dir . --select stg_bronze_preview
+
+First model results:
+- Model: stg_bronze_preview
+- Input: January 2015 local CSV
+- Rows: 34
+- Columns: 239
+- Model execution time: 0.26 seconds
+- Total model run time: 0.57 seconds
+- PASS: 1
+- ERROR: 0
+
+Sample validation:
+- Facebook France: 84.68%
+- Facebook Senegal: 98.84%
+
+Limitations:
+This preliminary model validates dbt and DuckDB.
+It reads one local CSV, not the full S3 dataset.
+Execution times are not benchmark results.
+
+Evidence:
+evidence/04_dbt_duckdb_setup.png
+evidence/05_dbt_first_model_execution.png

@@ -1,0 +1,7 @@
+statcounter:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: statcounter.duckdb
+      threads: 4
