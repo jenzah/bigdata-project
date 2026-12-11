@@ -1,0 +1,66 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/opt/spark/python/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/11 01:49:18 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+26/12/11 01:49:53 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:53 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:53 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:53 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:53 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:53 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:54 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:49:55 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 01:50:00 WARN AbstractS3ACommitterFactory: Using standard FileOutputCommitter to commit work. This is slow and potentially unsafe.
+26/12/11 01:50:00 WARN AbstractS3ACommitterFactory: Using standard FileOutputCommitter to commit work. This is slow and potentially unsafe.
+26/12/11 01:50:01 WARN AbstractS3ACommitterFactory: Using standard FileOutputCommitter to commit work. This is slow and potentially unsafe.
+26/12/11 01:50:02 WARN AbstractS3ACommitterFactory: Using standard FileOutputCommitter to commit work. This is slow and potentially unsafe.
+2026-12-11 01:50:04 | gold | INFO | silver_rows_used               157475
+2026-12-11 01:50:04 | gold | INFO | yearly_rows                    14726
+2026-12-11 01:50:04 | gold | INFO | countries_in_either_year       238
+2026-12-11 01:50:04 | gold | INFO | countries_in_both_years        237
+2026-12-11 01:50:04 | gold | INFO | excluded_not_in_both_years     1
+2026-12-11 01:50:04 | gold | INFO | gold_rows                      237
+2026-12-11 01:50:04 | gold | INFO | seconds                        40.73
+2026-12-11 01:50:04 | gold | INFO | Excluded (not in both years): ['Christmas Island']
+2026-12-11 01:50:04 | gold | INFO | Summary: {'n_countries': 237, 'n_low_coverage': 1, 'n_fb_first_2015': 234, 'n_fb_first_2025': 215, 'n_lost_first_place': 20, 'n_declined': 218, 'avg_delta_pts': -22.26, 'median_delta_pts': -18.37, 'n_countries_reliable': 236, 'avg_delta_pts_reliable': -22.45}
+2026-12-11 01:50:04 | gold | INFO | Top 10 declines (low coverage excluded):
+  Lao People's Democratic Republic: 97.57 -> 20.8 (-76.77 pts), Facebook -> X (Twitter)
+  Bermuda: 87.22 -> 12.74 (-74.48 pts), Facebook -> X (Twitter)
+  Uganda: 89.3 -> 15.24 (-74.06 pts), Facebook -> X (Twitter)
+  Thailand: 98.55 -> 27.65 (-70.90 pts), Facebook -> X (Twitter)
+  Antarctica: 82.14 -> 11.38 (-70.77 pts), Facebook -> X (Twitter)
+  Hong Kong: 91.62 -> 24.39 (-67.23 pts), Facebook -> X (Twitter)
+  Myanmar: 96.38 -> 29.44 (-66.94 pts), Facebook -> Facebook
+  Jamaica: 92.9 -> 27.21 (-65.69 pts), Facebook -> Instagram
+  Niue: 90.14 -> 24.51 (-65.63 pts), Facebook -> X (Twitter)
+  Iran Islamic Republic of: 68.08 -> 4.03 (-64.05 pts), Facebook -> Instagram
+2026-12-11 01:50:04 | gold | INFO | Metrics written to /home/onyxia/work/bigdata-project/src/logs/gold_metrics.json
+2026-12-11 01:50:05 | py4j.clientserver | INFO | Closing down clientserver connection
