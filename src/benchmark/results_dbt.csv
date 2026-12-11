@@ -1,0 +1,10 @@
+engine,dataset,scale_factor,stage,run,wall_seconds,peak_rss_mb,rows_out,input_mb,started_at_utc,host_cpus,host,notes
+dbt_duckdb,x1,1,bronze_to_silver,1,12.3208,,850117,3.1061,2026-12-11T14:41:10.877778+00:00,24,vscode-pyspark-981518-0,4 dbt threads; local S3 cache; CLI startup included; model_seconds=6.1393; S3 transfers excluded
+dbt_duckdb,x1,1,silver_to_gold,1,7.2197,,237,3.1061,2026-12-11T14:41:23.415205+00:00,24,vscode-pyspark-981518-0,4 dbt threads; local S3 cache; CLI startup included; model_seconds=0.8420; S3 transfers excluded
+dbt_duckdb,x1,1,end_to_end,1,13.0936,,237,3.1061,2026-12-11T14:41:30.698058+00:00,24,vscode-pyspark-981518-0,4 dbt threads; local S3 cache; CLI startup included; model_seconds=6.6619; S3 transfers excluded
+dbt_duckdb,x1,1,bronze_to_silver,2,12.5655,,850117,3.1061,2026-12-11T14:41:43.855159+00:00,24,vscode-pyspark-981518-0,4 dbt threads; local S3 cache; CLI startup included; model_seconds=6.3082; S3 transfers excluded
+dbt_duckdb,x1,1,silver_to_gold,2,6.5818,,237,3.1061,2026-12-11T14:41:56.473761+00:00,24,vscode-pyspark-981518-0,4 dbt threads; local S3 cache; CLI startup included; model_seconds=0.8067; S3 transfers excluded
+dbt_duckdb,x1,1,end_to_end,2,13.0422,,237,3.1061,2026-12-11T14:42:03.117948+00:00,24,vscode-pyspark-981518-0,4 dbt threads; local S3 cache; CLI startup included; model_seconds=6.7897; S3 transfers excluded
+dbt_duckdb,x1,1,bronze_to_silver,3,12.1974,,850117,3.1061,2026-12-11T14:42:16.222876+00:00,24,vscode-pyspark-981518-0,4 dbt threads; local S3 cache; CLI startup included; model_seconds=6.2845; S3 transfers excluded
+dbt_duckdb,x1,1,silver_to_gold,3,6.9196,,237,3.1061,2026-12-11T14:42:28.475912+00:00,24,vscode-pyspark-981518-0,4 dbt threads; local S3 cache; CLI startup included; model_seconds=0.8464; S3 transfers excluded
+dbt_duckdb,x1,1,end_to_end,3,12.8877,,237,3.1061,2026-12-11T14:42:35.457559+00:00,24,vscode-pyspark-981518-0,4 dbt threads; local S3 cache; CLI startup included; model_seconds=6.8600; S3 transfers excluded

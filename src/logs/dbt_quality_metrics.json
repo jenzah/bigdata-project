@@ -1,0 +1,24 @@
+{
+  "raw_cells": 857514,
+  "null_or_empty_values": 0,
+  "non_numeric_values": 0,
+  "out_of_range_values": 0,
+  "silver_rows": 850117,
+  "countries": 238,
+  "country_months_sum_not_100": 0,
+  "duplicate_keys": 0,
+  "independent_verification_france": {
+    "2015": {
+      "python": 81.20333333333333,
+      "dbt": 81.20333333333333,
+      "difference": 0.0,
+      "months": 12
+    },
+    "2025": {
+      "python": 75.895,
+      "dbt": 75.895,
+      "difference": 0.0,
+      "months": 12
+    }
+  }
+}

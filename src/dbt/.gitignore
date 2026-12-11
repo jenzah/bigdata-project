@@ -5,3 +5,5 @@ dbt_packages/
 *.duckdb.wal
 .user.yml
 __pycache__/
+bronze_cache/
+exports/

@@ -5,8 +5,8 @@
 set -euo pipefail
 
 export BUCKET="$KUBERNETES_NAMESPACE"
-export S3_ENDPOINT_URL=$(aws configure get endpoint_url --profile 'default' || echo "https://$AWS_S3_ENDPOINT")
-REGION=$(aws configure get region --profile 'default' || echo "us-east-1")
+export S3_ENDPOINT_URL="https://${AWS_S3_ENDPOINT#https://}"
+REGION="${AWS_REGION:-${AWS_DEFAULT_REGION:-us-east-1}}"
 
 kubectl delete configmap s3-config --ignore-not-found
 kubectl create configmap s3-config \
@@ -16,7 +16,7 @@ kubectl create configmap s3-config \
 
 kubectl delete secret s3-credentials --ignore-not-found
 kubectl create secret generic s3-credentials \
-  --from-env-file=<(aws configure export-credentials --profile 'default' --format env-no-export)
+  --from-env-file=<(aws configure export-credentials --format env-no-export)
 
 kubectl get configmap s3-config -o jsonpath='{.data}'; echo
 kubectl describe secret s3-credentials | grep -E '^(Name|AWS_)'   # key names and sizes only

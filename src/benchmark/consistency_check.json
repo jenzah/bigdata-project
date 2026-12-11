@@ -1,0 +1,23 @@
+{
+  "rows_spark": 237,
+  "rows_dbt": 237,
+  "rows_common": 237,
+  "only_in_spark": [],
+  "only_in_dbt": [],
+  "tolerance": 0.01,
+  "mismatches": {
+    "fb_share_2015": [],
+    "fb_share_2025": [],
+    "delta_pts": [],
+    "top_platform_2015": [],
+    "top_platform_2025": [],
+    "lost_first_place": [],
+    "rank_by_decline": []
+  },
+  "max_abs_diff": {
+    "fb_share_2015": 0.01,
+    "fb_share_2025": 0.01,
+    "delta_pts": 0.01
+  },
+  "status": "OK"
+}
