@@ -15,6 +15,7 @@ Usage:
 import argparse
 import time
 
+from pyspark import StorageLevel
 from pyspark.sql import DataFrame, SparkSession
 from pyspark.sql import functions as F
 
@@ -94,7 +95,9 @@ def build_silver(spark: SparkSession, input_path: str, output_path: str) -> dict
     m: dict = {"input_path": input_path, "output_path": output_path}
     t0 = time.perf_counter()
 
-    lines = read_bronze(spark, input_path).cache()
+    # DISK_ONLY: x100 lines hold ~24k fields each; reading MEMORY_AND_DISK blocks back into the
+    # small driver heap runs out of memory, disk-only streams them row by row instead.
+    lines = read_bronze(spark, input_path).persist(StorageLevel.DISK_ONLY)
     m["raw_files"] = lines.select("source_file").distinct().count()
     m["raw_lines_non_empty"] = lines.count()
     m["dq_broken_quoted_fields"] = lines.agg(F.sum("n_broken")).first()[0] or 0

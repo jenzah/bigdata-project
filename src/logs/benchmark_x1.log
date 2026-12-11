@@ -1,0 +1,299 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/opt/spark/python/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/11 19:12:49 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-11 19:12:55 | benchmark | INFO | x1    run 1 session_start         9.70 s  peak 695.5 MB  rows 
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2026-12-11 19:13:11 | silver | INFO | Read 132 files, 3735 non-empty lines
+2026-12-11 19:13:23 | silver | INFO | Wide -> long: 857514 cells (country x platform x month)
+2026-12-11 19:14:24 | silver | INFO | input_path                           s3a://user-j-zahora-ece/bronze/statcounter/
+2026-12-11 19:14:24 | silver | INFO | output_path                          s3a://user-j-zahora-ece/scale_test/x1/silver/
+2026-12-11 19:14:24 | silver | INFO | raw_files                            132
+2026-12-11 19:14:24 | silver | INFO | raw_lines_non_empty                  3735
+2026-12-11 19:14:24 | silver | INFO | dq_broken_quoted_fields              0
+2026-12-11 19:14:24 | silver | INFO | files_with_header                    132
+2026-12-11 19:14:24 | silver | INFO | files_without_header                 0
+2026-12-11 19:14:24 | silver | INFO | raw_platform_rows                    3603
+2026-12-11 19:14:24 | silver | INFO | dq_rows_wrong_cell_count             0
+2026-12-11 19:14:24 | silver | INFO | long_cells_total                     857514
+2026-12-11 19:14:24 | silver | INFO | valid_cells                          857514
+2026-12-11 19:14:24 | silver | INFO | dq_unparsed_file_date                0
+2026-12-11 19:14:24 | silver | INFO | dq_null_or_empty_value               0
+2026-12-11 19:14:24 | silver | INFO | dq_non_numeric_value                 0
+2026-12-11 19:14:24 | silver | INFO | dq_out_of_range_0_100                0
+2026-12-11 19:14:24 | silver | INFO | dq_null_or_unknown_country           0
+2026-12-11 19:14:24 | silver | INFO | dq_country_renamed                   0
+2026-12-11 19:14:24 | silver | INFO | dq_platform_renamed                  62832
+2026-12-11 19:14:24 | silver | INFO | dq_exact_duplicates_removed          0
+2026-12-11 19:14:24 | silver | INFO | dq_conflicting_duplicate_keys        0
+2026-12-11 19:14:24 | silver | INFO | dq_alias_rows_merged                 0
+2026-12-11 19:14:24 | silver | INFO | dq_all_zero_country_months           278
+2026-12-11 19:14:24 | silver | INFO | dq_all_zero_rows_removed             7397
+2026-12-11 19:14:24 | silver | INFO | country_months                       31138
+2026-12-11 19:14:24 | silver | INFO | dq_sum_not_100_country_months        0
+2026-12-11 19:14:24 | silver | INFO | dq_sum_tolerance_pts                 1.0
+2026-12-11 19:14:24 | silver | INFO | sum_min                              99.95
+2026-12-11 19:14:24 | silver | INFO | sum_max                              100.03000000000003
+2026-12-11 19:14:24 | silver | INFO | months_total                         132
+2026-12-11 19:14:24 | silver | INFO | countries                            238
+2026-12-11 19:14:24 | silver | INFO | dq_countries_missing_some_years      2
+2026-12-11 19:14:24 | silver | INFO | dq_countries_missing_some_months     9
+2026-12-11 19:14:24 | silver | INFO | silver_rows                          850117
+2026-12-11 19:14:24 | silver | INFO | seconds                              87.15
+2026-12-11 19:14:24 | silver | INFO | Countries missing some years: ['Pitcairn (8/11 years)', 'Christmas Island (10/11 years)']
+2026-12-11 19:14:24 | silver | INFO | Sum != 100 examples: []
+2026-12-11 19:14:24 | silver | INFO | All-zero examples: ['Christmas Island 2015-01', 'Norfolk Island 2015-01', 'Pitcairn 2015-01', 'Christmas Island 2015-02', 'Norfolk Island 2015-02', 'Pitcairn 2015-02', 'Christmas Island 2015-03', 'Norfolk Island 2015-03', 'Pitcairn 2015-03', 'Antarctica 2015-05']
+2026-12-11 19:14:24 | silver | INFO | Platforms by year: {'2022': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'Yahoo! Buzz', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2015': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Hyves', 'Kaboodle', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2019': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Hyves', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2016': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'Kaboodle', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2017': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'Kaboodle', 'LinkedIn', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'Yahoo! Buzz', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2023': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'MySpace', 'Netlog', 'Odnoklassniki', 'Pinterest', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2025': ['Delicious', 'Digg', 'Facebook', 'Fark', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Reddit', 'Sina Weibo', 'StumbleUpon', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2021': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'Yahoo! Buzz', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2020': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2018': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Hyves', 'Instagram', 'Kaboodle', 'LinkedIn', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2024': ['Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'Kaboodle', 'LinkedIn', 'MySpace', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Reddit', 'Sina Weibo', 'StumbleUpon', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut']}
+2026-12-11 19:14:24 | benchmark | INFO | x1    run 1 bronze_to_silver     87.20 s  peak 2053.8 MB  rows 850117
+26/12/11 19:14:38 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:38 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:38 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:38 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:38 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:38 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:38 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:38 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:39 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:40 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:40 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:40 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:40 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:40 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:14:40 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+2026-12-11 19:14:45 | gold | INFO | silver_rows_used               157475
+2026-12-11 19:14:45 | gold | INFO | yearly_rows                    14726
+2026-12-11 19:14:45 | gold | INFO | countries_in_either_year       238
+2026-12-11 19:14:45 | gold | INFO | countries_in_both_years        237
+2026-12-11 19:14:45 | gold | INFO | excluded_not_in_both_years     1
+2026-12-11 19:14:45 | gold | INFO | gold_rows                      237
+2026-12-11 19:14:45 | gold | INFO | seconds                        20.8
+2026-12-11 19:14:45 | gold | INFO | Excluded (not in both years): ['Christmas Island']
+2026-12-11 19:14:45 | gold | INFO | Summary: {'n_countries': 237, 'n_low_coverage': 1, 'n_fb_first_2015': 234, 'n_fb_first_2025': 215, 'n_lost_first_place': 20, 'n_declined': 218, 'avg_delta_pts': -22.26, 'median_delta_pts': -18.37, 'n_countries_reliable': 236, 'avg_delta_pts_reliable': -22.45}
+2026-12-11 19:14:45 | gold | INFO | Top 10 declines (low coverage excluded):
+  Lao People's Democratic Republic: 97.57 -> 20.8 (-76.77 pts), Facebook -> X (Twitter)
+  Bermuda: 87.22 -> 12.74 (-74.48 pts), Facebook -> X (Twitter)
+  Uganda: 89.3 -> 15.24 (-74.06 pts), Facebook -> X (Twitter)
+  Thailand: 98.55 -> 27.65 (-70.90 pts), Facebook -> X (Twitter)
+  Antarctica: 82.14 -> 11.38 (-70.77 pts), Facebook -> X (Twitter)
+  Hong Kong: 91.62 -> 24.39 (-67.23 pts), Facebook -> X (Twitter)
+  Myanmar: 96.38 -> 29.44 (-66.94 pts), Facebook -> Facebook
+  Jamaica: 92.9 -> 27.21 (-65.69 pts), Facebook -> Instagram
+  Niue: 90.14 -> 24.51 (-65.63 pts), Facebook -> X (Twitter)
+  Iran Islamic Republic of: 68.08 -> 4.03 (-64.05 pts), Facebook -> Instagram
+2026-12-11 19:14:45 | benchmark | INFO | x1    run 1 silver_to_gold       20.81 s  peak 2402.1 MB  rows 237
+2026-12-11 19:14:45 | benchmark | INFO | x1    run 1 end_to_end          108.00 s  peak 2402.1 MB  rows 237
+2026-12-11 19:14:46 | benchmark | INFO | x1    run 2 session_start         0.23 s  peak 2388.4 MB  rows 
+2026-12-11 19:14:51 | silver | INFO | Read 132 files, 3735 non-empty lines
+2026-12-11 19:15:00 | silver | INFO | Wide -> long: 857514 cells (country x platform x month)
+2026-12-11 19:15:52 | silver | INFO | input_path                           s3a://user-j-zahora-ece/bronze/statcounter/
+2026-12-11 19:15:52 | silver | INFO | output_path                          s3a://user-j-zahora-ece/scale_test/x1/silver/
+2026-12-11 19:15:52 | silver | INFO | raw_files                            132
+2026-12-11 19:15:52 | silver | INFO | raw_lines_non_empty                  3735
+2026-12-11 19:15:52 | silver | INFO | dq_broken_quoted_fields              0
+2026-12-11 19:15:52 | silver | INFO | files_with_header                    132
+2026-12-11 19:15:52 | silver | INFO | files_without_header                 0
+2026-12-11 19:15:52 | silver | INFO | raw_platform_rows                    3603
+2026-12-11 19:15:52 | silver | INFO | dq_rows_wrong_cell_count             0
+2026-12-11 19:15:52 | silver | INFO | long_cells_total                     857514
+2026-12-11 19:15:52 | silver | INFO | valid_cells                          857514
+2026-12-11 19:15:52 | silver | INFO | dq_unparsed_file_date                0
+2026-12-11 19:15:52 | silver | INFO | dq_null_or_empty_value               0
+2026-12-11 19:15:52 | silver | INFO | dq_non_numeric_value                 0
+2026-12-11 19:15:52 | silver | INFO | dq_out_of_range_0_100                0
+2026-12-11 19:15:52 | silver | INFO | dq_null_or_unknown_country           0
+2026-12-11 19:15:52 | silver | INFO | dq_country_renamed                   0
+2026-12-11 19:15:52 | silver | INFO | dq_platform_renamed                  62832
+2026-12-11 19:15:52 | silver | INFO | dq_exact_duplicates_removed          0
+2026-12-11 19:15:52 | silver | INFO | dq_conflicting_duplicate_keys        0
+2026-12-11 19:15:52 | silver | INFO | dq_alias_rows_merged                 0
+2026-12-11 19:15:52 | silver | INFO | dq_all_zero_country_months           278
+2026-12-11 19:15:52 | silver | INFO | dq_all_zero_rows_removed             7397
+2026-12-11 19:15:52 | silver | INFO | country_months                       31138
+2026-12-11 19:15:52 | silver | INFO | dq_sum_not_100_country_months        0
+2026-12-11 19:15:52 | silver | INFO | dq_sum_tolerance_pts                 1.0
+2026-12-11 19:15:52 | silver | INFO | sum_min                              99.95
+2026-12-11 19:15:52 | silver | INFO | sum_max                              100.03000000000003
+2026-12-11 19:15:52 | silver | INFO | months_total                         132
+2026-12-11 19:15:52 | silver | INFO | countries                            238
+2026-12-11 19:15:52 | silver | INFO | dq_countries_missing_some_years      2
+2026-12-11 19:15:52 | silver | INFO | dq_countries_missing_some_months     9
+2026-12-11 19:15:52 | silver | INFO | silver_rows                          850117
+2026-12-11 19:15:52 | silver | INFO | seconds                              65.6
+2026-12-11 19:15:52 | silver | INFO | Countries missing some years: ['Pitcairn (8/11 years)', 'Christmas Island (10/11 years)']
+2026-12-11 19:15:52 | silver | INFO | Sum != 100 examples: []
+2026-12-11 19:15:52 | silver | INFO | All-zero examples: ['Christmas Island 2015-01', 'Norfolk Island 2015-01', 'Pitcairn 2015-01', 'Christmas Island 2015-02', 'Norfolk Island 2015-02', 'Pitcairn 2015-02', 'Christmas Island 2015-03', 'Norfolk Island 2015-03', 'Pitcairn 2015-03', 'Antarctica 2015-05']
+2026-12-11 19:15:52 | silver | INFO | Platforms by year: {'2022': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'Yahoo! Buzz', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2015': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Hyves', 'Kaboodle', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2019': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Hyves', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2016': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'Kaboodle', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2017': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'Kaboodle', 'LinkedIn', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'Yahoo! Buzz', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2023': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'MySpace', 'Netlog', 'Odnoklassniki', 'Pinterest', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2025': ['Delicious', 'Digg', 'Facebook', 'Fark', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Reddit', 'Sina Weibo', 'StumbleUpon', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2021': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'Yahoo! Buzz', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2020': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2018': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Hyves', 'Instagram', 'Kaboodle', 'LinkedIn', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2024': ['Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'Kaboodle', 'LinkedIn', 'MySpace', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Reddit', 'Sina Weibo', 'StumbleUpon', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut']}
+2026-12-11 19:15:52 | benchmark | INFO | x1    run 2 bronze_to_silver     65.62 s  peak 2583.1 MB  rows 850117
+26/12/11 19:16:01 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:01 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:01 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:01 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:01 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:01 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:02 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:02 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:02 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:02 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:02 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:02 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:02 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:02 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:16:03 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+2026-12-11 19:16:08 | gold | INFO | silver_rows_used               157475
+2026-12-11 19:16:08 | gold | INFO | yearly_rows                    14726
+2026-12-11 19:16:08 | gold | INFO | countries_in_either_year       238
+2026-12-11 19:16:08 | gold | INFO | countries_in_both_years        237
+2026-12-11 19:16:08 | gold | INFO | excluded_not_in_both_years     1
+2026-12-11 19:16:08 | gold | INFO | gold_rows                      237
+2026-12-11 19:16:08 | gold | INFO | seconds                        15.85
+2026-12-11 19:16:08 | gold | INFO | Excluded (not in both years): ['Christmas Island']
+2026-12-11 19:16:08 | gold | INFO | Summary: {'n_countries': 237, 'n_low_coverage': 1, 'n_fb_first_2015': 234, 'n_fb_first_2025': 215, 'n_lost_first_place': 20, 'n_declined': 218, 'avg_delta_pts': -22.26, 'median_delta_pts': -18.37, 'n_countries_reliable': 236, 'avg_delta_pts_reliable': -22.45}
+2026-12-11 19:16:08 | gold | INFO | Top 10 declines (low coverage excluded):
+  Lao People's Democratic Republic: 97.57 -> 20.8 (-76.77 pts), Facebook -> X (Twitter)
+  Bermuda: 87.22 -> 12.74 (-74.48 pts), Facebook -> X (Twitter)
+  Uganda: 89.3 -> 15.24 (-74.06 pts), Facebook -> X (Twitter)
+  Thailand: 98.55 -> 27.65 (-70.90 pts), Facebook -> X (Twitter)
+  Antarctica: 82.14 -> 11.38 (-70.77 pts), Facebook -> X (Twitter)
+  Hong Kong: 91.62 -> 24.39 (-67.23 pts), Facebook -> X (Twitter)
+  Myanmar: 96.38 -> 29.44 (-66.94 pts), Facebook -> Facebook
+  Jamaica: 92.9 -> 27.21 (-65.69 pts), Facebook -> Instagram
+  Niue: 90.14 -> 24.51 (-65.63 pts), Facebook -> X (Twitter)
+  Iran Islamic Republic of: 68.08 -> 4.03 (-64.05 pts), Facebook -> Instagram
+2026-12-11 19:16:08 | benchmark | INFO | x1    run 2 silver_to_gold       15.86 s  peak 2578.5 MB  rows 237
+2026-12-11 19:16:08 | benchmark | INFO | x1    run 2 end_to_end           81.48 s  peak 2583.1 MB  rows 237
+2026-12-11 19:16:08 | benchmark | INFO | x1    run 3 session_start         0.18 s  peak 2561.7 MB  rows 
+2026-12-11 19:16:12 | silver | INFO | Read 132 files, 3735 non-empty lines
+2026-12-11 19:16:21 | silver | INFO | Wide -> long: 857514 cells (country x platform x month)
+2026-12-11 19:17:10 | silver | INFO | input_path                           s3a://user-j-zahora-ece/bronze/statcounter/
+2026-12-11 19:17:10 | silver | INFO | output_path                          s3a://user-j-zahora-ece/scale_test/x1/silver/
+2026-12-11 19:17:10 | silver | INFO | raw_files                            132
+2026-12-11 19:17:10 | silver | INFO | raw_lines_non_empty                  3735
+2026-12-11 19:17:10 | silver | INFO | dq_broken_quoted_fields              0
+2026-12-11 19:17:10 | silver | INFO | files_with_header                    132
+2026-12-11 19:17:10 | silver | INFO | files_without_header                 0
+2026-12-11 19:17:10 | silver | INFO | raw_platform_rows                    3603
+2026-12-11 19:17:10 | silver | INFO | dq_rows_wrong_cell_count             0
+2026-12-11 19:17:10 | silver | INFO | long_cells_total                     857514
+2026-12-11 19:17:10 | silver | INFO | valid_cells                          857514
+2026-12-11 19:17:10 | silver | INFO | dq_unparsed_file_date                0
+2026-12-11 19:17:10 | silver | INFO | dq_null_or_empty_value               0
+2026-12-11 19:17:10 | silver | INFO | dq_non_numeric_value                 0
+2026-12-11 19:17:10 | silver | INFO | dq_out_of_range_0_100                0
+2026-12-11 19:17:10 | silver | INFO | dq_null_or_unknown_country           0
+2026-12-11 19:17:10 | silver | INFO | dq_country_renamed                   0
+2026-12-11 19:17:10 | silver | INFO | dq_platform_renamed                  62832
+2026-12-11 19:17:10 | silver | INFO | dq_exact_duplicates_removed          0
+2026-12-11 19:17:10 | silver | INFO | dq_conflicting_duplicate_keys        0
+2026-12-11 19:17:10 | silver | INFO | dq_alias_rows_merged                 0
+2026-12-11 19:17:10 | silver | INFO | dq_all_zero_country_months           278
+2026-12-11 19:17:10 | silver | INFO | dq_all_zero_rows_removed             7397
+2026-12-11 19:17:10 | silver | INFO | country_months                       31138
+2026-12-11 19:17:10 | silver | INFO | dq_sum_not_100_country_months        0
+2026-12-11 19:17:10 | silver | INFO | dq_sum_tolerance_pts                 1.0
+2026-12-11 19:17:10 | silver | INFO | sum_min                              99.95
+2026-12-11 19:17:10 | silver | INFO | sum_max                              100.03000000000003
+2026-12-11 19:17:10 | silver | INFO | months_total                         132
+2026-12-11 19:17:10 | silver | INFO | countries                            238
+2026-12-11 19:17:10 | silver | INFO | dq_countries_missing_some_years      2
+2026-12-11 19:17:10 | silver | INFO | dq_countries_missing_some_months     9
+2026-12-11 19:17:10 | silver | INFO | silver_rows                          850117
+2026-12-11 19:17:10 | silver | INFO | seconds                              61.74
+2026-12-11 19:17:10 | silver | INFO | Countries missing some years: ['Pitcairn (8/11 years)', 'Christmas Island (10/11 years)']
+2026-12-11 19:17:10 | silver | INFO | Sum != 100 examples: []
+2026-12-11 19:17:10 | silver | INFO | All-zero examples: ['Christmas Island 2015-01', 'Norfolk Island 2015-01', 'Pitcairn 2015-01', 'Christmas Island 2015-02', 'Norfolk Island 2015-02', 'Pitcairn 2015-02', 'Christmas Island 2015-03', 'Norfolk Island 2015-03', 'Pitcairn 2015-03', 'Antarctica 2015-05']
+2026-12-11 19:17:10 | silver | INFO | Platforms by year: {'2022': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'Yahoo! Buzz', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2015': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Hyves', 'Kaboodle', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2019': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Hyves', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2016': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'Kaboodle', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2017': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'Kaboodle', 'LinkedIn', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'Yahoo! Buzz', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2023': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'MySpace', 'Netlog', 'Odnoklassniki', 'Pinterest', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2025': ['Delicious', 'Digg', 'Facebook', 'Fark', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Reddit', 'Sina Weibo', 'StumbleUpon', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2021': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'Yahoo! Buzz', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2020': ['Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'Google+', 'Hi5', 'Instagram', 'LinkedIn', 'Mixx', 'MySpace', 'Netlog', 'Newsvine', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut'], '2018': ['BallHype', 'Bebo', 'Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Hyves', 'Instagram', 'Kaboodle', 'LinkedIn', 'MySpace', 'Netlog', 'Newsvine', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Plaxo', 'Propeller', 'Reddit', 'Renren', 'Sina Weibo', 'StumbleUpon', 'ThisNext', 'Tuenti', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'iWiW', 'mixi', 'news.ycombinator.com', 'orkut'], '2024': ['Delicious', 'Digg', 'Facebook', 'Fark', 'FriendFeed', 'Google+', 'Hi5', 'Instagram', 'Kaboodle', 'LinkedIn', 'MySpace', 'NowPublic', 'Odnoklassniki', 'Pinterest', 'Reddit', 'Sina Weibo', 'StumbleUpon', 'Tumblr', 'VKontakte', 'Vimeo', 'X (Twitter)', 'YouTube', 'Youku', 'mixi', 'news.ycombinator.com', 'orkut']}
+2026-12-11 19:17:10 | benchmark | INFO | x1    run 3 bronze_to_silver     61.75 s  peak 2623.5 MB  rows 850117
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:20 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/11 19:17:21 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+2026-12-11 19:17:25 | gold | INFO | silver_rows_used               157475
+2026-12-11 19:17:25 | gold | INFO | yearly_rows                    14726
+2026-12-11 19:17:25 | gold | INFO | countries_in_either_year       238
+2026-12-11 19:17:25 | gold | INFO | countries_in_both_years        237
+2026-12-11 19:17:25 | gold | INFO | excluded_not_in_both_years     1
+2026-12-11 19:17:25 | gold | INFO | gold_rows                      237
+2026-12-11 19:17:25 | gold | INFO | seconds                        15.22
+2026-12-11 19:17:25 | gold | INFO | Excluded (not in both years): ['Christmas Island']
+2026-12-11 19:17:25 | gold | INFO | Summary: {'n_countries': 237, 'n_low_coverage': 1, 'n_fb_first_2015': 234, 'n_fb_first_2025': 215, 'n_lost_first_place': 20, 'n_declined': 218, 'avg_delta_pts': -22.26, 'median_delta_pts': -18.37, 'n_countries_reliable': 236, 'avg_delta_pts_reliable': -22.45}
+2026-12-11 19:17:25 | gold | INFO | Top 10 declines (low coverage excluded):
+  Lao People's Democratic Republic: 97.57 -> 20.8 (-76.77 pts), Facebook -> X (Twitter)
+  Bermuda: 87.22 -> 12.74 (-74.48 pts), Facebook -> X (Twitter)
+  Uganda: 89.3 -> 15.24 (-74.06 pts), Facebook -> X (Twitter)
+  Thailand: 98.55 -> 27.65 (-70.90 pts), Facebook -> X (Twitter)
+  Antarctica: 82.14 -> 11.38 (-70.77 pts), Facebook -> X (Twitter)
+  Hong Kong: 91.62 -> 24.39 (-67.23 pts), Facebook -> X (Twitter)
+  Myanmar: 96.38 -> 29.44 (-66.94 pts), Facebook -> Facebook
+  Jamaica: 92.9 -> 27.21 (-65.69 pts), Facebook -> Instagram
+  Niue: 90.14 -> 24.51 (-65.63 pts), Facebook -> X (Twitter)
+  Iran Islamic Republic of: 68.08 -> 4.03 (-64.05 pts), Facebook -> Instagram
+2026-12-11 19:17:25 | benchmark | INFO | x1    run 3 silver_to_gold       15.23 s  peak 2621.7 MB  rows 237
+2026-12-11 19:17:25 | benchmark | INFO | x1    run 3 end_to_end           76.98 s  peak 2623.5 MB  rows 237
+2026-12-11 19:17:26 | benchmark | INFO | Median wall-clock seconds (this invocation):
+2026-12-11 19:17:26 | benchmark | INFO |   x1    session_start     median     0.23 s  (min 0.18, max 9.70, n=3)
+2026-12-11 19:17:26 | benchmark | INFO |   x1    bronze_to_silver  median    65.62 s  (min 61.75, max 87.20, n=3)
+2026-12-11 19:17:26 | benchmark | INFO |   x1    silver_to_gold    median    15.86 s  (min 15.23, max 20.81, n=3)
+2026-12-11 19:17:26 | benchmark | INFO |   x1    end_to_end        median    81.48 s  (min 76.98, max 108.00, n=3)
+2026-12-11 19:17:26 | benchmark | INFO | Results appended to /home/onyxia/work/bigdata-project/src/benchmark/results_spark.csv
+2026-12-11 19:17:26 | py4j.clientserver | INFO | Closing down clientserver connection

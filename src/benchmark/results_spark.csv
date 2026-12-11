@@ -1,0 +1,13 @@
+engine,dataset,scale_factor,stage,run,wall_seconds,peak_rss_mb,rows_out,input_mb,started_at_utc,host_cpus,host,notes
+spark,x1,1,session_start,1,9.703,695.5,,,2026-12-11T19:12:45+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,bronze_to_silver,1,87.196,2053.8,850117,3.11,2026-12-11T19:12:45+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,silver_to_gold,1,20.807,2402.1,237,,2026-12-11T19:12:45+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,end_to_end,1,108.003,2402.1,237,3.11,2026-12-11T19:12:45+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,session_start,2,0.228,2388.4,,,2026-12-11T19:14:46+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,bronze_to_silver,2,65.624,2583.1,850117,3.11,2026-12-11T19:14:46+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,silver_to_gold,2,15.859,2578.5,237,,2026-12-11T19:14:46+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,end_to_end,2,81.484,2583.1,237,3.11,2026-12-11T19:14:46+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,session_start,3,0.178,2561.7,,,2026-12-11T19:16:08+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,bronze_to_silver,3,61.754,2623.5,850117,3.11,2026-12-11T19:16:08+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,silver_to_gold,3,15.226,2621.7,237,,2026-12-11T19:16:08+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
+spark,x1,1,end_to_end,3,76.98,2623.5,237,3.11,2026-12-11T19:16:08+00:00,24,vscode-pyspark-444794-0,vscode-pyspark 4CPU/3.7Go
