@@ -1,0 +1,63 @@
+{
+  "written_at_utc": "2026-12-11T19:14:45+00:00",
+  "input_path": "s3a://user-j-zahora-ece/scale_test/x1/silver/",
+  "output_path": "s3a://user-j-zahora-ece/scale_test/x1/gold/",
+  "start_year": 2015,
+  "end_year": 2025,
+  "silver_rows_used": 157475,
+  "yearly_rows": 14726,
+  "countries_in_either_year": 238,
+  "countries_in_both_years": 237,
+  "excluded_not_in_both_years": 1,
+  "excluded_list": [
+    "Christmas Island"
+  ],
+  "gold_rows": 237,
+  "summary": {
+    "n_countries": 237,
+    "n_low_coverage": 1,
+    "n_fb_first_2015": 234,
+    "n_fb_first_2025": 215,
+    "n_lost_first_place": 20,
+    "n_declined": 218,
+    "avg_delta_pts": -22.26,
+    "median_delta_pts": -18.37,
+    "n_countries_reliable": 236,
+    "avg_delta_pts_reliable": -22.45
+  },
+  "top10_decline": [
+    "Lao People's Democratic Republic: 97.57 -> 20.8 (-76.77 pts), Facebook -> X (Twitter)",
+    "Bermuda: 87.22 -> 12.74 (-74.48 pts), Facebook -> X (Twitter)",
+    "Uganda: 89.3 -> 15.24 (-74.06 pts), Facebook -> X (Twitter)",
+    "Thailand: 98.55 -> 27.65 (-70.90 pts), Facebook -> X (Twitter)",
+    "Antarctica: 82.14 -> 11.38 (-70.77 pts), Facebook -> X (Twitter)",
+    "Hong Kong: 91.62 -> 24.39 (-67.23 pts), Facebook -> X (Twitter)",
+    "Myanmar: 96.38 -> 29.44 (-66.94 pts), Facebook -> Facebook",
+    "Jamaica: 92.9 -> 27.21 (-65.69 pts), Facebook -> Instagram",
+    "Niue: 90.14 -> 24.51 (-65.63 pts), Facebook -> X (Twitter)",
+    "Iran Islamic Republic of: 68.08 -> 4.03 (-64.05 pts), Facebook -> Instagram"
+  ],
+  "lost_first_place_list": [
+    "American Samoa (X (Twitter))",
+    "Antarctica (X (Twitter))",
+    "Azerbaijan (Instagram)",
+    "Bermuda (X (Twitter))",
+    "Hong Kong (X (Twitter))",
+    "Iran Islamic Republic of (Instagram)",
+    "Iraq (Instagram)",
+    "Jamaica (Instagram)",
+    "Japan (X (Twitter))",
+    "Kazakhstan (YouTube)",
+    "Korea Republic of (YouTube)",
+    "Lao People's Democratic Republic (X (Twitter))",
+    "Niue (X (Twitter))",
+    "Panama (Instagram)",
+    "Russian Federation (VKontakte)",
+    "Tajikistan (Instagram)",
+    "Thailand (X (Twitter))",
+    "Turkey (Instagram)",
+    "Uganda (X (Twitter))",
+    "Uzbekistan (Instagram)"
+  ],
+  "seconds": 20.8
+}
