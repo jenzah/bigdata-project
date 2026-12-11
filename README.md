@@ -2,7 +2,7 @@
 
 **Auteurs** : VALONY Anne Laure — ZAHORA Jennifer
 
-**Prérequis** : compte Onyxia (SSP Cloud) ; service `vscode-pyspark` (Spark 3.5, Python ≥ 3.10) lancé avec le rôle Kubernetes *admin* ; `aws` et `kubectl` (fournis par le service) ; `pip install psutil` (mesure mémoire, facultatif).
+**Prérequis** : compte Onyxia (SSP Cloud) ; service `vscode-pyspark` (Spark 3.5, Python ≥ 3.10 ; benchmark mesuré avec 4 CPU et 3,7 Go de RAM) lancé avec le rôle Kubernetes *admin* ; `aws` et `kubectl` (fournis par le service) ; `pip install psutil` (mesure mémoire, facultatif).
 
 **Jeu de données** : StatCounter Global Stats, *Social Media Stats* par pays (tous appareils), 132 CSV mensuels de 2015-01 à 2025-12, versionnés tels quels dans `src/data/raw/`. Source : <https://gs.statcounter.com/social-media-stats>. Licence : CC BY-SA 3.0, © [StatCounter](https://gs.statcounter.com/). Date de téléchargement : 21/11/2026. Taille : 2.96 Mo. Les valeurs sont des parts du trafic web référé par chaque réseau, et non des nombres d'utilisateurs.
 
@@ -33,12 +33,14 @@ kubectl delete job upload-bronze; kubectl delete configmap s3-config; kubectl de
 
 # 2. Bronze -> Silver (Spark)          -> logs et compteurs qualité dans src/logs/silver_metrics.json
 python src/spark/silver.py
+
 # 3. Silver -> Gold (Spark)            -> src/data/gold/facebook_decline.csv + src/logs/gold_metrics.json
 python src/spark/gold.py
+
 # 4. Benchmark x1 / x100, puis cohérence avec la sortie gold dbt
 python src/spark/make_scale_data.py --factor 100 --out /tmp/scale_x100
 aws s3 cp /tmp/scale_x100 s3://$BUCKET/scale_test/x100/bronze/ --recursive $S3 --only-show-errors
-python src/spark/benchmark.py --runs 3 --notes "vscode-pyspark <N> CPU / <M> Go"   # -> src/benchmark/results_spark.csv
+python src/spark/benchmark.py --runs 3 --notes "vscode-pyspark 4CPU/3.7Go"   # -> src/benchmark/results_spark.csv
 python src/spark/compare_gold.py --dbt <chemin/gold_dbt.csv> --tol 0.01             # -> src/benchmark/consistency_check.json
 ```
 

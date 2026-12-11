@@ -76,8 +76,7 @@ def get_spark(app_name: str, s3: bool = True) -> SparkSession:
         # Onyxia quota here is 4 GiB for the whole namespace: keep the driver small by default.
         .config("spark.driver.memory", os.environ.get("SPARK_DRIVER_MEMORY", "1g"))
         # Small data: 200 shuffle partitions would mostly be overhead.
-        .config("spark.sql.shuffle.partitions", os.environ.get("SPARK_SHUFFLE_PARTITIONS", "16"))
-        .config("spark.sql.session.timeZone", "UTC")
+        .config("spark.sql.shuffle.partitions", os.environ.get("SPARK_SHUFFLE_PARTITIONS", "16"))        .config("spark.sql.session.timeZone", "UTC")
         .config("spark.sql.sources.partitionOverwriteMode", "static")
         .config("spark.ui.showConsoleProgress", "false")
     )
